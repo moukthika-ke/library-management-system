@@ -1,0 +1,16 @@
+
+===== Run started at 2026-10-22T11:53:37.9497118+05:30 =====
+input/books.txt | line 9 | original text: B,104,Bad Price,Example,-12.00,1 | InvalidPriceException: Price cannot be negative: -12.0
+input/books.txt | line 10 | original text: P,203,Bad Deposit,Example,20.00,1,-5.00,false | InvalidDepositException: Security deposit cannot be negative: -5.0
+input/books.txt | line 11 | original text: B,105,Bad Copies,Example,9.99,-1 | InvalidQuantityException: Copies available cannot be negative.
+input/requests.txt | line 5 | original text: 204,1,1,0 | DepositNotPaidException: Security deposit has not been paid for book ID 204.
+input/requests.txt | line 6 | original text: 999,0,1,0 | BookNotFoundException: Book ID not found: 999.
+input/requests.txt | line 7 | original text: 102,0,0,10 | InvalidQuantityException: Days late must be nonnegative and quantity must be positive.
+
+===== Run started at 2026-10-22T11:57:44.8432618+05:30 =====
+input/books.txt | line 9 | original text: B,104,Bad Price,Example,-12.00,1 | InvalidPriceException: Price cannot be negative: -12.0
+input/books.txt | line 10 | original text: P,203,Bad Deposit,Example,20.00,1,-5.00,false | InvalidDepositException: Security deposit cannot be negative: -5.0
+input/books.txt | line 11 | original text: B,105,Bad Copies,Example,9.99,-1 | InvalidQuantityException: Copies available cannot be negative.
+input/requests.txt | line 5 | original text: 204,1,1,0 | DepositNotPaidException: Security deposit has not been paid for book ID 204.
+input/requests.txt | line 6 | original text: 999,0,1,0 | BookNotFoundException: Book ID not found: 999.
+input/requests.txt | line 7 | original text: 102,0,0,10 | InvalidQuantityException: Days late must be nonnegative and quantity must be positive.

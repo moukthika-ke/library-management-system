@@ -1,0 +1,90 @@
+LIBRARY BOOK MANAGEMENT REPORT
+==============================
+
+REQUEST RESULTS
+---------------
+Request line: 3
+Book ID: 101
+Title: The Hobbit
+Issue Status: Successful (1 copy)
+Late Fine: 10.00
+Cost Before Discount: 15.50
+Total Cost: 13.95
+
+Request line: 4
+Book ID: 201
+Title: Java Fundamentals
+Issue Status: Successful (2 copies)
+Late Fine: 30.00
+Cost Before Discount: 70.00
+Total Cost: 66.50
+Deposit Refund: 0.00
+
+Request line 5 failed: DepositNotPaidException — Security deposit has not been paid for book ID 204.
+
+Request line 6 failed: BookNotFoundException — Book ID not found: 999.
+
+Request line 7 failed: InvalidQuantityException — Days late must be nonnegative and quantity must be positive.
+
+LIBRARY INVENTORY
+=================
+Book ID: 101
+Title: The Hobbit
+Author: J.R.R. Tolkien
+Price: 15.50
+Copies Available: 3
+Cost for one copy: 15.50
+Cost for one copy with 10% discount: 13.95
+
+Book ID: 201
+Title: Java Fundamentals
+Author: A. Author
+Price: 35.00
+Copies Available: 1
+Security Deposit: 10.00
+Deposit Paid: true
+Cost for one copy: 35.00
+Cost for one copy with 10% discount: 31.50
+
+Book ID: 102
+Title: Clean Code
+Author: Robert C. Martin
+Price: 42.50
+Copies Available: 5
+Cost for one copy: 42.50
+Cost for one copy with 10% discount: 38.25
+
+Book ID: 202
+Title: Database Systems
+Author: C. Writer
+Price: 53.00
+Copies Available: 2
+Security Deposit: 15.00
+Deposit Paid: true
+Cost for one copy: 53.00
+Cost for one copy with 10% discount: 47.70
+
+Book ID: 103
+Title: Algorithms
+Author: S. Example
+Price: 29.99
+Copies Available: 6
+Cost for one copy: 29.99
+Cost for one copy with 10% discount: 26.99
+
+Book ID: 204
+Title: Premium Reading
+Author: D. Writer
+Price: 24.00
+Copies Available: 2
+Security Deposit: 12.00
+Deposit Paid: false
+Cost for one copy: 24.00
+Cost for one copy with 10% discount: 21.60
+
+PRICE COMPARISON
+Costlier of first two book IDs: 201
+findPremiumTitle result (highest-priced book ID): 202
+Book Count: 6
+
+Record Summary: records read=14, accepted=8, rejected=6
