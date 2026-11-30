@@ -1,0 +1,11 @@
+9
+# Six valid books followed by three rejected records
+B,101,The Hobbit,J.R.R. Tolkien,15.50,4
+P,201,Java Fundamentals,A. Author,35.00,3,10.00,true
+B,102,Clean Code,Robert C. Martin,42.50,5
+P,202,Database Systems,C. Writer,53.00,2,15.00,true
+B,103,Algorithms,S. Example,29.99,6
+P,204,Premium Reading,D. Writer,24.00,2,12.00,false
+B,104,Bad Price,Example,-12.00,1
+P,203,Bad Deposit,Example,20.00,1,-5.00,false
+B,105,Bad Copies,Example,9.99,-1
